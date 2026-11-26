@@ -3,7 +3,7 @@ Owner: Siti Nur Fatimah
 
 COS30019 Assignment 2A - Route Finding (tree-based search)
 
-Usage:   python search.py <filename> <method>
+Use:   python search.py <filename> <method>
 Methods: DFS  BFS  GBFS  AS  CUS1  CUS2
 
 Output:  <filename> <method>

@@ -1,5 +1,6 @@
 """
 map_base.py - COS30019 Assignment 2B (TBRGS) - Research: map visualisation
+Siti
 """
 import os
 import sys
